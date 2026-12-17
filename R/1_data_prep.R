@@ -2,7 +2,7 @@ library(tidyverse)
 library(wisconsink12)
 library(scales)
 
-sy <- "2024-25"
+sy <- "2025-26"
 sy2 <- sy
 
 mps <- c("Traditional Public", "Instrumentality Charter", "Partnership")

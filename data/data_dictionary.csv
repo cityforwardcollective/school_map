@@ -1,5 +1,5 @@
 school_year,School year.
-dpi_true_id,"Unique idea created by concatenating the District Code (or '0000' for Private schools) and the School Code, with '_' separating."
+dpi_true_id,"Unique idea created by concatenating the District Code (or '0000' for Private schools) and the School Code, with '_' separating. Schools with more than one campus have one row per campus; additional campuses add a suffix to the school's id (e.g., '8011_8127_HS') and carry the same report card data as the school."
 lat,Latitude of the school.
 long,Longitude of the school.
 school_name,School name.
